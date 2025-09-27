@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Sri Rudra IT Solutions | Dashboard</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Top navigation -->
+  <header>
+    <img src="assets/logo.png" class="logo" alt="Logo"/>
+    <nav>
+      <a href="#" class="active">Home</a>
+      <a href="#">Team</a>
+      <a href="#">Organization</a>
+      <a href="#">Help</a>
+    </nav>
+  </header>
+
+  <div class="app">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img src="assets/icon-home.svg" title="Home" alt=""/>
+      <img src="assets/icon-team.svg" title="Team" alt=""/>
+      <img src="assets/icon-org.svg" title="Org" alt=""/>
+      <img src="assets/icon-leave.svg" title="Leave" alt=""/>
+      <img src="assets/icon-time.svg" title="Time" alt=""/>
+      <img src="assets/icon-attendance.svg" title="Attendance" alt=""/>
+      <img src="assets/icon-more.svg" title="More" alt=""/>
+      <img src="assets/icon-reports.svg" title="Reports" alt=""/>
+    </aside>
+
+    <!-- Main content -->
+    <main class="main">
+      <div id="dashView">
+        <div class="header-bar">
+          <div class="time-info">
+            <span>Elapsed: <strong id="timer">00:00:00</strong></span>
+            <button id="logoutBtn" class="btn-primary">Logout</button>
+            <div id="sessionTotal" style="margin-left:16px;"></div>
+          </div>
+        </div>
+
+        <section class="week-calendar">
+          <h3>Your Week</h3>
+          <div id="weekGrid"></div>
+        </section>
+
+        <section class="holiday-section">
+          <h3>Upcoming Public Holidays (India)</h3>
+          <ul id="holidaysList"></ul>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

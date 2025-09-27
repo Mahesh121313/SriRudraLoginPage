@@ -1,0 +1,113 @@
+/* RESET & BASE */
+* { box-sizing: border-box; margin:0; padding:0; }
+html, body { height:100%; font-family:'Segoe UI',sans-serif; background:#F4F5F7; }
+
+/* COMMON */
+.hidden { display:none !important; }
+.btn-primary {
+  padding:.6rem 1.2rem; background:#1A73E8; color:#fff;
+  border:none; border-radius:4px; cursor:pointer;
+  font-size:.95rem; transition:background .2s;
+}
+.btn-primary:hover { background:#1669C1; }
+
+/* TOP NAV */
+header {
+  position:fixed; top:0; left:0; right:0; height:56px;
+  background:#fff; box-shadow:0 1px 4px rgba(0,0,0,0.1);
+  display:flex; align-items:center; padding:0 24px; z-index:10;
+}
+header .logo { height:32px; }
+header nav { margin-left:32px; display:flex; gap:24px; }
+header nav a {
+  text-decoration:none; color:#5F6368; font-size:.9rem; padding:8px;
+}
+header nav a.active, header nav a:hover { color:#1A73E8; }
+
+/* LAYOUT */
+.app {
+  display:flex; padding-top:56px; height:100%;
+}
+.sidebar {
+  position:fixed; top:56px; bottom:0; left:0; width:72px;
+  background:#fff; border-right:1px solid #E0E0E0;
+  display:flex; flex-direction:column; align-items:center;
+  padding:16px 0; gap:24px;
+}
+.sidebar img {
+  width:24px; opacity:.6; cursor:pointer; transition:opacity .2s;
+}
+.sidebar img:hover, .sidebar img.active { opacity:1; }
+
+.main {
+  margin-left:72px; padding:24px; flex:1; overflow-y:auto;
+}
+
+/* LOGIN PAGE */
+.login-page {
+  display:flex; justify-content:center; align-items:center; height:100vh;
+}
+.login-card {
+  background:#fff; padding:2rem; border-radius:8px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  width:100%; max-width:360px; text-align:center;
+}
+.login-logo {
+  width:80px; margin-bottom:1rem;
+}
+.login-card h2 {
+  margin-bottom:1.5rem; color:#202124; font-size:1.25rem;
+}
+.input-group {
+  text-align:left; margin-bottom:1rem;
+}
+.input-group label {
+  display:block; margin-bottom:.3rem; color:#5F6368; font-size:.9rem;
+}
+.input-group input {
+  width:100%; padding:.6rem; font-size:1rem;
+  border:1px solid #DADCE0; border-radius:4px;
+}
+
+/* HEADER BAR */
+.header-bar {
+  background:#fff; padding:16px; border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.05);
+  margin-bottom:24px; display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+}
+.time-info span {
+  color:#202124; font-size:.95rem;
+}
+
+/* WEEK CALENDAR GRID */
+#weekGrid {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:12px;
+  margin-bottom:24px;
+}
+.week-day {
+  background:#fff; border-radius:8px; padding:12px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.05);
+  text-align:center;
+  font-size:.9rem;
+}
+.week-day .date { font-weight:600; }
+.week-day .dow  { color:#5F6368; margin:4px 0; }
+.week-day .status.present { color:#1A73E8; }
+.week-day .status.holiday { color:#D93025; }
+
+/* HOLIDAYS */
+.holiday-section h3 { font-size:1.1rem; color:#202124; margin-bottom:8px;}
+#holidaysList {
+  list-style:none; padding:0;
+}
+#holidaysList li {
+  margin:6px 0; color:#5F6368; font-size:.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px) {
+  .sidebar { display:none; }
+  .main { margin-left:0; padding:16px; }
+}
